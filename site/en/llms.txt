@@ -1,32 +1,29 @@
 # Zixu
 
-> Zixu is an open-source posture log and daily exercise planner for adults living with scoliosis. It turns a two-minute check-in into a short, conservative routine, stops on red flags, and does not diagnose or treat.
+> Zixu (姿序) is an open-source exercise and posture log for adults with scoliosis. The app is currently available in Chinese. Its English site provides eight guides, a printable log and a waitlist.
 
-## Status
-- The English version is in preparation; the waitlist is open: {{BASE_URL}}/#waitlist
-- A Chinese version is live at https://body.liang111.top (web and Android).
+## Product and availability
 
-## What it does
-- Daily check-in: back discomfort from 0 to 10, energy, and the minutes available.
-- A short routine of low-load exercises, each with its own stop rules.
-- No routine on a day with red flags: numbness or tingling in the legs, pain shooting down a leg, new weakness, changes in bladder or bowel control, sudden sharp back pain.
-- If discomfort is clearly higher after a session, the next one can be made lighter or turned into a rest day.
-- Posture photos taken the same way each time, compared side by side.
-
-## What it does not do
-- It does not diagnose scoliosis, measure the Cobb angle, or promise any change to the curve.
-- It is not for children or teenagers.
+- [Zixu in English]({{BASE_URL}}/): What the app records, how it plans a routine and when it stops.
+- [Weekly exercise log]({{BASE_URL}}/weekly-log): A free one-page sheet with a sample entry, to print and fill in privately. No sign-up.
+- [English app waitlist]({{BASE_URL}}/#waitlist): The English app has not launched. Do not send health details.
+- [Chinese app](https://body.liang111.top/): Web and Android.
+- [Privacy notice]({{BASE_URL}}/privacy): Scope of the English website and waitlist.
 
 ## Guides
-- Scoliosis exercises for adults: what to do at home, and when to stop: {{BASE_URL}}/guides/scoliosis-exercises-for-adults
-- Scoliosis exercises to avoid, and what to do instead: {{BASE_URL}}/guides/scoliosis-exercises-to-avoid
-- Can you run with scoliosis?: {{BASE_URL}}/guides/can-you-run-with-scoliosis
-- Can you squat or deadlift with scoliosis?: {{BASE_URL}}/guides/squat-deadlift-with-scoliosis
-- Staying active with scoliosis after 50: {{BASE_URL}}/guides/scoliosis-after-50
-- How to check for scoliosis at home, and what it can't tell you: {{BASE_URL}}/guides/check-for-scoliosis-at-home
-- How to take posture photos you can compare over time: {{BASE_URL}}/guides/posture-photos-you-can-compare
-- Back pain with scoliosis: red flags that need a doctor: {{BASE_URL}}/guides/back-pain-red-flags
 
-## Links
-- Privacy notice: {{BASE_URL}}/privacy
-- Source code (MIT): https://github.com/fengziliang43-cmyk/posture-training-app
+- [Scoliosis guides for adults]({{BASE_URL}}/guides/): All topics, sources and limitations.
+- [Which back pain symptoms need urgent help?]({{BASE_URL}}/guides/back-pain-red-flags)
+- [Where can I start with exercise at home?]({{BASE_URL}}/guides/scoliosis-exercises-for-adults)
+- [Which exercises might I need to change?]({{BASE_URL}}/guides/scoliosis-exercises-to-avoid)
+- [Can I run with scoliosis?]({{BASE_URL}}/guides/can-you-run-with-scoliosis)
+- [Can I squat or deadlift?]({{BASE_URL}}/guides/squat-deadlift-with-scoliosis)
+- [How can I stay active after 50?]({{BASE_URL}}/guides/scoliosis-after-50)
+- [What can I check at home?]({{BASE_URL}}/guides/check-for-scoliosis-at-home)
+- [How do I take comparable posture photos?]({{BASE_URL}}/guides/posture-photos-you-can-compare)
+
+## Scope and source code
+
+- [Check-in rules](https://github.com/fengziliang43-cmyk/posture-training-app/blob/9a4415802feee3eb6590d2061e35959d74d639dc/src/core/readiness.ts): Self-reported warning signs block exercise generation. The app does not diagnose or treat, measure a curve or assess urgency.
+- [Plan generator](https://github.com/fengziliang43-cmyk/posture-training-app/blob/9a4415802feee3eb6590d2061e35959d74d639dc/src/core/plan-generator.ts): A blocked plan has an empty exercise list.
+- [MIT-licensed source](https://github.com/fengziliang43-cmyk/posture-training-app): The open-source project.

@@ -331,3 +331,145 @@ main > section.waitlist {
   font-size: 15px;
   color: var(--muted);
 }
+
+/* Shared reading and navigation patterns */
+:root {
+  --link: #5142bf;
+  --wash: #eeebff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --link: #c4bcff;
+    --wash: #27223e;
+  }
+}
+
+a:not(.button, .brand, .site-nav a, .site-footer a) { color: var(--link); }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
+:is(section, h2)[id] { scroll-margin-top: 24px; }
+
+.eyebrow, .example figcaption {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--link);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  column-gap: 22px;
+  row-gap: 12px;
+  margin: 24px 0 14px;
+  font-weight: 700;
+}
+
+.decision {
+  margin-top: 20px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  background: var(--wash);
+}
+
+.decision summary { cursor: pointer; color: var(--link); font-weight: 700; }
+.decision p { margin: 12px 0 0; }
+.directory .guide-list a { display: block; }
+.directory .guide-list .note { margin: 4px 0 0; }
+.directory .guide-list li { padding: 16px 20px; }
+.directory .hero p:last-child { margin-bottom: 0; }
+.directory section:first-of-type + section .guide-list li { background: var(--warn-soft); }
+.prose .cta h2 { margin-top: 0; font-size: 22px; }
+.related { margin: 32px 0 0; border-top: 1px solid var(--line); }
+.related h2 { font-size: 22px; }
+.print-only { display: none; }
+
+.print-help {
+  margin: 24px 0 0;
+  padding: 18px 22px;
+  background: var(--wash);
+  border-radius: 14px;
+}
+
+.print-help p { margin: 6px 0 0; }
+.example, .sheet {
+  margin: 18px 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  padding: 20px;
+  border-radius: 14px;
+}
+
+.example p { margin: 6px 0 0; }
+.log .sheet h2 { margin-top: 0; }
+.week { display: flex; align-items: baseline; gap: 8px; font-weight: 700; }
+.week span { flex: 1; border-bottom: 1px solid var(--muted); max-width: 210px; }
+.sheet table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.sheet caption { text-align: left; font-weight: 700; margin: 8px 0; }
+.sheet th, .sheet td { border: 1px solid var(--line); padding: 9px 3px; text-align: center; }
+.sheet thead th { background: var(--wash); }
+.sheet th:first-child { width: 10%; }
+.sheet th:nth-child(2) { width: 25%; }
+.sheet th:nth-child(3) { width: 9%; }
+.sheet th:is(:nth-child(4), :nth-child(5)) { width: 13%; }
+.sheet tbody th { height: 50px; }
+.prompts p {
+  max-width: none;
+  font-weight: 600;
+  margin: 18px 0;
+  padding-bottom: 26px;
+  border-bottom: 1px solid var(--line);
+}
+.sheet .note { margin: 0; }
+
+@media screen and (max-width: 560px) {
+  .sheet { padding: 14px; margin-inline: -8px; }
+  .sheet table { font-size: clamp(11px, 3.2vw, 14px); }
+  .sheet th, .sheet td { padding: 6px 1px; }
+  .sheet th:first-child { width: 12%; }
+  .sheet th:nth-child(2) { width: 20%; }
+  .sheet th:nth-child(3) { width: 10%; }
+  .sheet th:is(:nth-child(4), :nth-child(5)) { width: 15%; }
+  .sheet tbody th { height: 36px; }
+  .hero-actions { align-items: flex-start; flex-direction: column; }
+  .site-nav { gap: 13px; }
+}
+
+@media print {
+  .log-page {
+    color-scheme: light;
+    --muted: #32323b;
+    --line: #8c8b95;
+    --text: #161620;
+    --link: #4539a4;
+    --wash: #efedf8;
+    color: var(--text);
+    background: white;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .log-page :is(.site-header, .site-footer, .screen-only) { display: none; }
+  .log-page .print-only { display: block; margin: 10pt 0 0; font-size: 9pt; }
+  .log-page main { max-width: none; padding: 0; }
+  .log-page h1 { font-size: 24pt; margin: 0 0 10pt; }
+  .log-page .eyebrow { margin: 0 0 5pt; }
+  .log-page p { max-width: none; margin-bottom: 7pt; }
+  .sheet { background: white; border: none; padding: 0; margin: 0; }
+  .sheet table { font-size: 10pt; }
+  .sheet caption { margin: 3pt 0 6pt; }
+  .sheet th, .sheet td { padding: 6pt 1pt; }
+  .sheet tbody th { height: 14.5mm; }
+  .sheet th:nth-child(2) { width: 25%; }
+  .sheet th:is(:nth-child(4), :nth-child(5)) { width: 11%; }
+  .sheet .prompts p { margin: 10pt 0; padding-bottom: 12mm; }
+  .sheet .note { font-size: 9.5pt; }
+}
